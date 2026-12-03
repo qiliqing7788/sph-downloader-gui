@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+已下载链接.txt
+*.mp4
+*.json
+build/
+dist/
+*.spec
